@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peptrace — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; padding: 40px 22px 96px; max-width: 720px;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #ffffff; color: #16181a;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000000; color: #f2f2f2; }
+    a { color: #ffffff; }
+    .rule { border-color: #2a2a2a; }
+    .box { background: #121212; border-color: #262626; }
+    code { background: #161616; }
+  }
+  h1 { font-size: 1.85rem; letter-spacing: -0.02em; margin: 0 0 6px; }
+  h2 { font-size: 1.12rem; letter-spacing: -0.01em; margin: 38px 0 10px; }
+  h3 { font-size: 0.98rem; margin: 22px 0 6px; }
+  .brand {
+    font: 600 0.72rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.28em; text-transform: uppercase; opacity: 0.55; margin: 0 0 18px;
+  }
+  .meta { font-size: 0.85rem; opacity: 0.6; margin: 0 0 8px; }
+  .rule { border: 0; border-top: 1px solid #e4e4e4; margin: 28px 0; }
+  .box {
+    background: #f6f6f6; border: 1px solid #e4e4e4; border-radius: 14px;
+    padding: 16px 18px; margin: 22px 0;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 7px 0; }
+  code {
+    font: 0.88em ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #f0f0f0; padding: 1px 5px; border-radius: 5px;
+  }
+  a { color: #16181a; }
+  footer { margin-top: 56px; font-size: 0.82rem; opacity: 0.6; }
+</style>
+</head>
+<body>
+
+<p class="brand">Peptrace</p>
+<h1>Support</h1>
+<p class="meta">Peptrace for iOS</p>
+
+<div class="box">
+  Email <a href="mailto:sitedrop@catalyticventure.com">sitedrop@catalyticventure.com</a>.
+  Please include your iOS version and what you were doing when the problem happened.
+  <strong>Do not include your health records</strong> — they are not needed to diagnose a bug.
+</div>
+
+<h2>Common questions</h2>
+
+<h3>My reminders are not appearing</h3>
+<p>Work through these in order:</p>
+<ul>
+  <li>Open <em>Settings → Reminders</em> in Peptrace. The diagnostics row shows whether
+      notifications are authorised, whether Time-Sensitive delivery is allowed, how many reminders
+      are currently scheduled, and when the next one fires.</li>
+  <li>Tap <strong>Send a test reminder now</strong>. It fires in about ten seconds.</li>
+  <li>Check iOS <em>Settings → Notifications → Peptrace</em> is allowed.</li>
+  <li>Check whether a Focus mode or <em>Reduce Interruptions</em> is filtering it. Peptrace marks
+      dose reminders as Time-Sensitive, which most Focus modes let through only if you permit it.</li>
+  <li>Confirm the schedule itself is active in the compound's regimen, and that today is a day it
+      actually falls on — a cycling or every-N-days schedule has off days by design.</li>
+</ul>
+
+<h3>Where is my data? Is it backed up?</h3>
+<p>
+  On your device only. There is no account and no server, which also means there is no copy
+  anywhere else. Use <em>Settings → Data</em> to export a backup file and keep it somewhere you
+  control. An encrypted iPhone backup also includes the app's data.
+  <strong>Deleting the app deletes its records.</strong>
+</p>
+
+<h3>Can I move my data to a new phone?</h3>
+<p>
+  Yes. Export a backup from the old device (<em>Settings → Data</em>), transfer the file, then
+  import it on the new device. Restoring replaces the current contents, and the app shows you what
+  the file contains before it does anything.
+</p>
+
+<h3>The calculator's answer is not what I expected</h3>
+<p>
+  Check the syringe picker first — a volume reads as a completely different number of units on a
+  U-100 barrel than on a U-40 one. Then read down the derivation: Peptrace shows every step of the
+  arithmetic rather than only the answer, so you can see exactly where your figures lead. If the
+  exact draw falls between two printed markings, the app also tells you what the nearest marking
+  actually delivers.
+</p>
+
+<h3>Why does it never suggest a dose?</h3>
+<p>
+  By design. Peptrace records what you enter and converts between units. It does not recommend a
+  dose, a schedule or a diluent volume, and it ships no protocol templates or compound strengths.
+  Enter what your prescriber specified.
+</p>
+
+<h3>Can I edit or delete something I logged before?</h3>
+<p>
+  Yes. Open <em>History</em>, tap any entry, and edit anything about it — including the day it
+  counts for, which matters if you logged a dose after midnight. Deleting asks you to confirm and
+  names the entry being removed.
+</p>
+
+<h3>Why can I only archive a vial, not delete it?</h3>
+<p>
+  Because doses were logged from it. Deleting it would silently erase part of your history, so the
+  app archives instead: the vial leaves your active list and every dose drawn from it stays intact.
+</p>
+
+<h2>Accessibility</h2>
+<p>
+  Peptrace supports Dynamic Type, VoiceOver, Reduce Motion and Differentiate Without Colour, and
+  speaks units in full rather than as abbreviations. If something is unusable at your settings,
+  please tell us — that is a bug worth fixing.
+</p>
+
+<h2>Not medical advice</h2>
+<p>
+  Peptrace is a record-keeping and unit-conversion tool, not a medical device. It does not
+  diagnose or treat anything and does not recommend doses. Consult a doctor or another qualified
+  healthcare professional in addition to using this app, and before making any medical decision.
+</p>
+
+<hr class="rule">
+<footer>
+  <a href="./privacy.html">Privacy Policy</a>
+</footer>
+
+</body>
+</html>
